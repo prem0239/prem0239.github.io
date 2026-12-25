@@ -28,7 +28,7 @@ export const profile = {
     ['Status', 'Final-year B.Sc. student'],
     ['Focus', 'AI, Data Science, GIS'],
     ['Based in', 'Anand, Gujarat'],
-    ['Volunteering', 'BAPS, Mehalav zone'],
+    ['Volunteering', 'BAPS Bal-karyakar, Mehalav zone'],
   ],
   education: {
     cgpa: 8.15,
@@ -36,7 +36,7 @@ export const profile = {
       ['Qualification', 'Bachelor of Science (B.Sc.) in Computer Science'],
       ['College', 'V.P. & R.P.T.P. Science College'],
       ['University', 'Sardar Patel University'],
-      ['Location', 'Vallabh Vidyanagar, Anand, Gujarat'],
+      ['Location', 'Ghunteli, Anand, Gujarat'],
       ['Status', 'Final-Year B.Sc. Computer Science Student'],
     ],
   },
