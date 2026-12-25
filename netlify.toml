@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The Vite app lives in a subdirectory. Paths below are relative to `base`.
+# `npm ci` is part of the command because deploys that run the build directly
+# (e.g. `netlify deploy`) don't install the dependencies in `base` first.
+[build]
+  base = "prem-portfolio"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+# Same Node major as .github/workflows/deploy.yml (Vite 8 needs ^20.19 or >=22.12).
+[build.environment]
+  NODE_VERSION = "22"
